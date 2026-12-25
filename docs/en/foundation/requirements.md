@@ -44,6 +44,7 @@ After new requirements are agreed, the agent updates documentation **before or t
 - new functionality — in [Specifications](../specifications/);
 - architecture changes — in [Architecture](../architecture/);
 - product decisions — on the [About project](../about) page;
-- processes and working rules — in [Workflow](../workflow/).
+- universal working rules — in [Agent Foundation](../foundation/);
+- specialized project processes — in [Project Workflows](../project-workflows/).
 
 Both language versions are updated according to the rules in [Working with documentation](./documentation).

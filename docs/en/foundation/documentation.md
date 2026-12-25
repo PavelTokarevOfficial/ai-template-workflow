@@ -8,7 +8,8 @@ All documentation MUST follow the [Documentation Writing Standard](./documentati
 
 | Section | What it describes |
 | --- | --- |
-| [Workflow](../workflow/) | How development and AI agent collaboration are organized |
+| [Agent Foundation](../foundation/) | Universal development process and AI agent collaboration rules |
+| [Project Workflows](../project-workflows/) | Specialized processes for the project domain or type |
 | [Architecture](../architecture/) | Technical structure of the application |
 | [Specifications](../specifications/) | Behavior of specific features |
 | [Deployment](../deploy/) | Deployment strategy: environments, builds, releases and rollback |
@@ -21,7 +22,8 @@ All documentation MUST follow the [Documentation Writing Standard](./documentati
 - Architecture change — update the Architecture section.
 - Deployment strategy change — update the Deployment section.
 - Product decision — record it on the [About project](../about) page.
-- Work process change — update Workflow.
+- Universal process change — update Agent Foundation.
+- Specialized project process change — update Project Workflows.
 
 Small internal changes that do not affect behavior or architecture do not require new documentation.
 

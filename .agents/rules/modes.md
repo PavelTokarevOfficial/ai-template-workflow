@@ -1,6 +1,6 @@
 # Modes
 
-Operational rules for Discussion, Planning and Implementation. Full description: `docs/en/workflow/development-process.md`.
+Operational rules for Discussion, Planning and Implementation. Full description: `docs/en/foundation/development-process.md`.
 
 ## Discussion (default for unclear tasks)
 

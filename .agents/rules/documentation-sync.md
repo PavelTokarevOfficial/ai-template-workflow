@@ -1,6 +1,6 @@
 # Bilingual documentation sync
 
-Detailed rules: `docs/en/workflow/documentation.md`. Writing style: `docs/en/workflow/documentation-standard.md`.
+Detailed rules: `docs/en/foundation/documentation.md`. Writing style: `docs/en/foundation/documentation-standard.md`.
 
 ## When to run
 

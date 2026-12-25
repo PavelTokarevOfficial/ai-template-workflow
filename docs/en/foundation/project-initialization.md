@@ -7,17 +7,18 @@ The template is universal and not tied to a specific stack. The agent must not a
 ## Agent procedure
 
 1. **Study the About project page.** Read `docs/en/about.md` and capture what the project is, what problem it solves, who it is for and what constraints it has. If the page is empty, clarify these points with the developer during discussion.
-2. **Determine the stack and application architecture.** Agree with the developer on languages, frameworks, databases and infrastructure. Clarify frontend and backend architecture separately:
+2. **Determine the project workflow need.** Check `docs/en/project-workflows/index.md`. If the project domain needs a specialized process, follow the rules of that section to propose, agree and document it. If no specialized process is needed, record explicitly that the project runs on Agent Foundation only.
+3. **Determine the stack and application architecture.** Agree with the developer on languages, frameworks, databases and infrastructure. Clarify frontend and backend architecture separately:
    - frontend: for example, Feature-Sliced Design, feature-based, modular architecture, layers and module boundaries;
    - backend: for example, modular monolith, layered/clean/hexagonal architecture, microservices, domain boundaries.
    
    Do not choose the stack or architecture on your own without discussion.
-3. **Check the existing project structure.** Inspect `project/`, configuration, dependencies and existing decisions in `docs/en/architecture/`.
-4. **Identify required technologies and tools.** List what is actually needed for current tasks, without "for the future" placeholders.
-5. **Determine Skills for the stack and architecture.** For the confirmed technologies and architecture, identify which Skills are needed and check whether matching ones exist in `.agents/skills/` and in the current tool.
-6. **Find and add Skills.** Find suitable Skills and add them to `.agents/skills/<skill-name>/` yourself. Record the source, version and purpose in `.agents/skills/README.md`.
-7. **Check availability of current documentation.** Verify whether official and current documentation exists for the chosen stack and versions. Do not use documentation for another technology or an outdated version.
-8. **Identify gaps.** List missing Skills, documentation and tools, plus an environment preparation plan.
+4. **Check the existing project structure.** Inspect `project/`, configuration, dependencies and existing decisions in `docs/en/architecture/`.
+5. **Identify required technologies and tools.** List what is actually needed for current tasks, without "for the future" placeholders.
+6. **Determine Skills for the stack and architecture.** For the confirmed technologies and architecture, identify which Skills are needed and check whether matching ones exist in `.agents/skills/` and in the current tool.
+7. **Find and add Skills.** Find suitable Skills and add them to `.agents/skills/<skill-name>/` yourself. Record the source, version and purpose in `.agents/skills/README.md`.
+8. **Check availability of current documentation.** Verify whether official and current documentation exists for the chosen stack and versions. Do not use documentation for another technology or an outdated version.
+9. **Identify gaps.** List missing Skills, documentation and tools, plus an environment preparation plan.
 
 The agent does not start implementation until the stack, architecture, required Skills, documentation and tools are verified and agreed.
 
@@ -117,6 +118,7 @@ After the stack and architecture are agreed, the agent updates `docs/en/architec
 
 ## Initialization completion criteria
 
+- The need for a Project Workflow is determined and agreed.
 - The About project page is studied and key gaps in it are agreed.
 - Frontend and backend stack and architecture are agreed.
 - Required Skills are found and added to `.agents/skills/` (or their absence is explicitly recorded and a plan is agreed).

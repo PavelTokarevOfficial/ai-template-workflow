@@ -42,4 +42,4 @@ A direct developer request to add a library or set up a project is approval for 
 
 - Existing approved stack decisions and project conventions take precedence.
 - Installation approval and environment changes follow `AGENTS.md`; this rule does not expand the allowed scope.
-- This rule complements `docs/en/workflow/project-initialization.md`.
+- This rule complements `docs/en/foundation/project-initialization.md`.

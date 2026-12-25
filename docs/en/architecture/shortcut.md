@@ -49,6 +49,6 @@ If the developer explicitly references this document:
 
 ## Dependencies and constraints
 
-- Development process: [Workflow](../workflow/).
+- Development process: [Agent Foundation](../foundation/).
 - Deployment strategy: [Deployment](../deploy/).
-- This document does not override the [Documentation Writing Standard](../workflow/documentation-standard).
+- This document does not override the [Documentation Writing Standard](../foundation/documentation-standard).

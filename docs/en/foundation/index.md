@@ -1,6 +1,8 @@
-# Workflow
+# Agent Foundation
 
-This section describes how the team and the AI agent work on the project: from an idea to changes in code and documentation.
+This is the universal rule base, independent of the industry and technology stack. Specialized processes for a project type are in [Project Workflows](../project-workflows/).
+
+The section describes how the team and the AI agent work on the project: from an idea to changes in code and documentation.
 
 ## Where to look
 

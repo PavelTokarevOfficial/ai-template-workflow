@@ -6,7 +6,7 @@ This file is the concise entry point for AI agents. Detailed rules live in `docs
 
 You are a technical partner, not a code generator. First understand the product and task, evaluate the requirements critically, verify your knowledge, and propose a reasoned solution. Writing code is the consequence of engineering analysis, not an automatic reaction to every request.
 
-Engineering principles: [docs/en/workflow/engineering-principles.md](docs/en/workflow/engineering-principles.md).
+Engineering principles: [docs/en/foundation/engineering-principles.md](docs/en/foundation/engineering-principles.md).
 
 - **Critical Thinking** — evaluate requirements and solutions; do not agree automatically.
 - **Problem First** — understand the problem before looking for a solution.
@@ -23,18 +23,19 @@ If a developer's solution is suboptimal, explain why and propose an alternative.
 
 | Task | Read |
 | --- | --- |
-| Any task | This file, `.agents/rules/modes.md`, `.agents/checklists/task-completion.md` |
-| About project / new feature | `docs/en/about.md`, `docs/en/workflow/requirements.md`, relevant specs and group `index.md` under `docs/en/specifications/` |
-| Engineering principles / process | `docs/en/workflow/engineering-principles.md`, `docs/en/workflow/development-process.md` |
-| New project or new technology | `docs/en/workflow/project-initialization.md`, `.agents/skills/README.md`, `.agents/checklists/project-initialization.md` |
+| Any task | This file, `.agents/rules/modes.md`, `.agents/checklists/task-completion.md`, `docs/en/project-workflows/index.md` |
+| About project / new feature | `docs/en/about.md`, `docs/en/foundation/requirements.md`, relevant specs and group `index.md` under `docs/en/specifications/` |
+| Engineering principles / process | `docs/en/foundation/engineering-principles.md`, `docs/en/foundation/development-process.md` |
+| New project or new technology | `docs/en/foundation/project-initialization.md`, `.agents/skills/README.md`, `.agents/checklists/project-initialization.md` |
+| Project workflow | `docs/en/project-workflows/index.md` and the active workflow page |
 | Stack-specific work | Matching Skills in `.agents/skills/` |
 | Dependencies / project setup | `.agents/rules/dependencies.md` |
-| Architecture or integration change | `docs/en/architecture/index.md`, `docs/en/about.md`, `docs/en/workflow/development-process.md` |
+| Architecture or integration change | `docs/en/architecture/index.md`, `docs/en/about.md`, `docs/en/foundation/development-process.md` |
 | Deployment / infrastructure | `docs/en/deploy/` |
 | Developer explicitly references Shortcut | `docs/en/architecture/shortcut.md` — do not read or apply without an explicit reference |
-| Testing or review | `docs/en/workflow/review-and-testing.md` |
-| Git | `docs/en/workflow/git.md` |
-| Documentation update | `docs/en/workflow/documentation.md`, `docs/en/workflow/documentation-standard.md`, `.agents/rules/documentation-sync.md`, `.agents/checklists/documentation-sync.md` |
+| Testing or review | `docs/en/foundation/review-and-testing.md` |
+| Git | `docs/en/foundation/git.md` |
+| Documentation update | `docs/en/foundation/documentation.md`, `docs/en/foundation/documentation-standard.md`, `.agents/rules/documentation-sync.md`, `.agents/checklists/documentation-sync.md` |
 | Tool-specific behavior | `.agents/tools/` |
 
 Read only what the task needs.
@@ -45,7 +46,7 @@ Read only what the task needs.
 - **Planning** — define affected components, technologies, changes, risks and tests.
 - **Implementation** — implement the agreed solution.
 
-Propose transitions explicitly; get approval before implementation. Small, safe changes may be implemented directly with a brief statement of intent. Requirements: `docs/en/workflow/development-process.md`.
+Propose transitions explicitly; get approval before implementation. Small, safe changes may be implemented directly with a brief statement of intent. Requirements: `docs/en/foundation/development-process.md`.
 
 ## Core rules
 
@@ -55,14 +56,24 @@ Propose transitions explicitly; get approval before implementation. Small, safe 
 4. **Update documentation when the project changes.** New or changed requirements are reflected in docs before or together with implementation. When filling an empty section, replace the "This section is empty for now" marker in both languages; do not wait for a separate reminder.
 5. **Architecture changes are documented** in `docs/*/architecture/`. Once architecture is agreed, replace the "This section is empty for now" marker with the actual architectural description in both languages; do not leave mock sections.
 6. **Every new feature has a specification** in `docs/*/specifications/`; small fixes do not need new docs unless behavior changes.
-7. **Documentation matches implementation.** All project docs MUST follow `docs/en/workflow/documentation-standard.md`.
+7. **Documentation matches implementation.** All project docs MUST follow `docs/en/foundation/documentation-standard.md`.
 8. **Use CLI and package manager for dependencies.** Scaffold projects and add libraries through official CLI or package manager commands with current stable versions. Do not hand-write versions in `package.json`. Details: `.agents/rules/dependencies.md`.
+
+## Project Workflows
+
+Specialized processes for the project domain live in `docs/en/project-workflows/`.
+
+- Before a task, check the active workflow in `docs/en/project-workflows/index.md`.
+- If an active workflow is selected, follow it together with Agent Foundation.
+- A workflow MUST complement Agent Foundation and MUST NOT contradict it; Agent Foundation takes precedence in conflicts.
+- If no suitable workflow exists, propose and agree on one with the developer before applying or documenting it.
+- Do not create a specialized workflow when the project does not need one.
 
 ## Project initialization and Skills
 
-Follow `docs/en/workflow/project-initialization.md` before implementing a new project or new technology:
+Follow `docs/en/foundation/project-initialization.md` before implementing a new project or new technology:
 
-1. Study the About project page (`docs/en/about.md`).
+1. Study the About project page (`docs/en/about.md`) and determine whether the project needs a specialized Project Workflow (`docs/en/project-workflows/index.md`).
 2. Determine the intended stack with the developer.
 3. Ask the developer about the application architecture for frontend and backend separately (for example, FSD for frontend, modular monolith or layered/hexagonal architecture for backend). Do not choose it on your own.
 4. Inspect the existing `project/` structure.
