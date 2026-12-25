@@ -73,6 +73,7 @@ const enSidebar = [
 export default defineConfig({
   title: 'Project Docs',
   description: 'AI-ready project template documentation',
+  base: process.env.BASE_PATH || '/',
   rewrites: {
     'ru/:rest*': ':rest*'
   },
