@@ -24,13 +24,20 @@ const ruSidebar = [
   {
     text: 'Архитектура',
     items: [
-      { text: 'Index', link: '/architecture/' }
+      { text: 'Index', link: '/architecture/' },
+      { text: 'Shortcut', link: '/architecture/shortcut' }
     ]
   },
   {
     text: 'Спецификации',
     items: [
       { text: 'Index', link: '/specifications/' }
+    ]
+  },
+  {
+    text: 'Деплой',
+    items: [
+      { text: 'Index', link: '/deploy/' }
     ]
   }
 ]
@@ -59,13 +66,20 @@ const enSidebar = [
   {
     text: 'Architecture',
     items: [
-      { text: 'Index', link: '/en/architecture/' }
+      { text: 'Index', link: '/en/architecture/' },
+      { text: 'Shortcut', link: '/en/architecture/shortcut' }
     ]
   },
   {
     text: 'Specifications',
     items: [
       { text: 'Index', link: '/en/specifications/' }
+    ]
+  },
+  {
+    text: 'Deploy',
+    items: [
+      { text: 'Index', link: '/en/deploy/' }
     ]
   }
 ]

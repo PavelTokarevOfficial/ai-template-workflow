@@ -20,4 +20,6 @@ features:
     details: Project structure, components, integrations and infrastructure.
   - title: Specifications
     details: Feature requirements, user scenarios, API contracts and data formats.
+  - title: Deployment
+    details: "Deployment strategy: environments, builds, releases and rollback."
 ---

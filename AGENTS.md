@@ -28,7 +28,10 @@ If a developer's solution is suboptimal, explain why and propose an alternative.
 | Engineering principles / process | `docs/en/workflow/engineering-principles.md`, `docs/en/workflow/development-process.md` |
 | New project or new technology | `docs/en/workflow/project-initialization.md`, `.agents/skills/README.md`, `.agents/checklists/project-initialization.md` |
 | Stack-specific work | Matching Skills in `.agents/skills/` |
+| Dependencies / project setup | `.agents/rules/dependencies.md` |
 | Architecture or integration change | `docs/en/architecture/index.md`, `docs/en/about.md`, `docs/en/workflow/development-process.md` |
+| Deployment / infrastructure | `docs/en/deploy/` |
+| Developer explicitly references Shortcut | `docs/en/architecture/shortcut.md` — do not read or apply without an explicit reference |
 | Testing or review | `docs/en/workflow/review-and-testing.md` |
 | Git | `docs/en/workflow/git.md` |
 | Documentation update | `docs/en/workflow/documentation.md`, `docs/en/workflow/documentation-standard.md`, `.agents/rules/documentation-sync.md`, `.agents/checklists/documentation-sync.md` |
@@ -53,6 +56,7 @@ Propose transitions explicitly; get approval before implementation. Small, safe 
 5. **Architecture changes are documented** in `docs/*/architecture/`. Once architecture is agreed, replace the "This section is empty for now" marker with the actual architectural description in both languages; do not leave mock sections.
 6. **Every new feature has a specification** in `docs/*/specifications/`; small fixes do not need new docs unless behavior changes.
 7. **Documentation matches implementation.** All project docs MUST follow `docs/en/workflow/documentation-standard.md`.
+8. **Use CLI and package manager for dependencies.** Scaffold projects and add libraries through official CLI or package manager commands with current stable versions. Do not hand-write versions in `package.json`. Details: `.agents/rules/dependencies.md`.
 
 ## Project initialization and Skills
 

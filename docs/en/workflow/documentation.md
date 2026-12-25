@@ -11,6 +11,7 @@ All documentation MUST follow the [Documentation Writing Standard](./documentati
 | [Workflow](../workflow/) | How development and AI agent collaboration are organized |
 | [Architecture](../architecture/) | Technical structure of the application |
 | [Specifications](../specifications/) | Behavior of specific features |
+| [Deployment](../deploy/) | Deployment strategy: environments, builds, releases and rollback |
 | [About project](../about) | What the project is, problem, audience, constraints and decisions |
 
 ## When to update documentation
@@ -18,6 +19,7 @@ All documentation MUST follow the [Documentation Writing Standard](./documentati
 - New functionality — add or update a specification.
 - Behavior change — update the existing specification.
 - Architecture change — update the Architecture section.
+- Deployment strategy change — update the Deployment section.
 - Product decision — record it on the [About project](../about) page.
 - Work process change — update Workflow.
 

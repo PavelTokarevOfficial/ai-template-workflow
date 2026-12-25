@@ -22,6 +22,10 @@
 
 `project/` is reserved for the application only. Technologies, module structure and run instructions are defined when the project starts.
 
+## Shortcut
+
+[Shortcut](./shortcut) is a developer hint for the preferred stack. It is not an AI agent instruction and is used only by explicit developer reference.
+
 ## Application architecture
 
 This section is empty for now.

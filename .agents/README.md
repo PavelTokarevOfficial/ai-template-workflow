@@ -13,6 +13,7 @@ This directory contains operational material for AI agents that complements `AGE
 
 - `skills/README.md` — Skill management rules and registry.
 - `rules/modes.md` — Discussion, Planning and Implementation rules.
+- `rules/dependencies.md` — dependency installation and project setup rules.
 - `rules/documentation-sync.md` — bilingual documentation update procedure.
 - `checklists/task-completion.md` — checks before reporting a task done.
 - `checklists/documentation-sync.md` — checks before finishing documentation changes.
