@@ -16,6 +16,7 @@ The section describes how the team and the AI agent work on the project: from an
 | How to manage branches, commits and pull requests | [Working with Git](./git) |
 | How to update documentation and keep languages in sync | [Working with documentation](./documentation) |
 | What style rules documentation follows | [Documentation standard](./documentation-standard) |
+| How and when to create diagrams in documentation | [Diagrams](./diagrams) |
 
 ## Core principles
 

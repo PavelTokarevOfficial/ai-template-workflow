@@ -8,4 +8,5 @@ Use together with `../rules/documentation-sync.md`.
 - [ ] Section links and relative links are valid in both versions.
 - [ ] New pages are added to `docs/.vitepress/config.mts` in both locale nav/sidebar.
 - [ ] Unchanged documents were not re-translated.
+- [ ] Changed behavior, data, states or structure has matching Mermaid diagrams in both language versions.
 - [ ] `cd docs && npm run docs:build` passes without dead-link errors.
