@@ -24,7 +24,7 @@ If a developer's solution is suboptimal, explain why and propose an alternative.
 | Task | Read |
 | --- | --- |
 | Any task | This file, `.agents/rules/modes.md`, `.agents/checklists/task-completion.md`, `docs/en/project-workflows/index.md` |
-| About project / new feature | `docs/en/about.md`, `docs/en/foundation/requirements.md`, relevant specs and group `index.md` under `docs/en/specifications/` |
+| About project / new feature | `docs/en/about.md`, `docs/en/foundation/requirements.md`, `docs/en/foundation/diagrams.md`, relevant specs and group `index.md` under `docs/en/specifications/` |
 | Engineering principles / process | `docs/en/foundation/engineering-principles.md`, `docs/en/foundation/development-process.md` |
 | New project or new technology | `docs/en/foundation/project-initialization.md`, `.agents/skills/README.md`, `.agents/checklists/project-initialization.md` |
 | Project workflow | `docs/en/project-workflows/index.md` and the active workflow page |
@@ -35,7 +35,7 @@ If a developer's solution is suboptimal, explain why and propose an alternative.
 | Developer explicitly references Shortcut | `docs/en/architecture/shortcut.md` — do not read or apply without an explicit reference |
 | Testing or review | `docs/en/foundation/review-and-testing.md` |
 | Git | `docs/en/foundation/git.md` |
-| Documentation update | `docs/en/foundation/documentation.md`, `docs/en/foundation/documentation-standard.md`, `.agents/rules/documentation-sync.md`, `.agents/checklists/documentation-sync.md` |
+| Documentation update | `docs/en/foundation/documentation.md`, `docs/en/foundation/documentation-standard.md`, `docs/en/foundation/diagrams.md`, `.agents/rules/documentation-sync.md`, `.agents/checklists/documentation-sync.md` |
 | Tool-specific behavior | `.agents/tools/` |
 
 Read only what the task needs.
@@ -58,6 +58,7 @@ Propose transitions explicitly; get approval before implementation. Small, safe 
 6. **Every new feature has a specification** in `docs/*/specifications/`; small fixes do not need new docs unless behavior changes.
 7. **Documentation matches implementation.** All project docs MUST follow `docs/en/foundation/documentation-standard.md`.
 8. **Use CLI and package manager for dependencies.** Scaffold projects and add libraries through official CLI or package manager commands with current stable versions. Do not hand-write versions in `package.json`. Details: `.agents/rules/dependencies.md`.
+9. **Update diagrams with documentation.** Add or update a Mermaid diagram in the same change, without waiting for a separate request, when a change affects feature behavior, data schema, lifecycle states, architecture, integrations, deployment or module dependencies. Details: `docs/en/foundation/diagrams.md`.
 
 ## Project Workflows
 

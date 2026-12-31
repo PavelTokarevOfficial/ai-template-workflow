@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+import { withMermaid } from 'vitepress-plugin-mermaid'
 
 const ruSidebar = [
   {
@@ -20,7 +21,8 @@ const ruSidebar = [
       { text: 'Ревью и тестирование', link: '/foundation/review-and-testing' },
       { text: 'Работа с Git', link: '/foundation/git' },
       { text: 'Работа с документацией', link: '/foundation/documentation' },
-      { text: 'Стандарт документации', link: '/foundation/documentation-standard' }
+      { text: 'Стандарт документации', link: '/foundation/documentation-standard' },
+      { text: 'Диаграммы', link: '/foundation/diagrams' }
     ]
   },
   {
@@ -74,7 +76,8 @@ const enSidebar = [
       { text: 'Review and testing', link: '/en/foundation/review-and-testing' },
       { text: 'Working with Git', link: '/en/foundation/git' },
       { text: 'Working with documentation', link: '/en/foundation/documentation' },
-      { text: 'Documentation standard', link: '/en/foundation/documentation-standard' }
+      { text: 'Documentation standard', link: '/en/foundation/documentation-standard' },
+      { text: 'Diagrams', link: '/en/foundation/diagrams' }
     ]
   },
   {
@@ -108,7 +111,7 @@ const enSidebar = [
   }
 ]
 
-export default defineConfig({
+export default withMermaid(defineConfig({
   title: 'Project Docs',
   description: 'AI-ready project template documentation',
   base: process.env.BASE_PATH || '/',
@@ -141,4 +144,4 @@ export default defineConfig({
   themeConfig: {
     socialLinks: []
   }
-})
+}))

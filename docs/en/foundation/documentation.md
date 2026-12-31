@@ -27,6 +27,10 @@ All documentation MUST follow the [Documentation Writing Standard](./documentati
 
 Small internal changes that do not affect behavior or architecture do not require new documentation.
 
+## Diagrams
+
+Diagrams MUST use Mermaid. The agent MUST add or update a diagram together with a matching change without waiting for a separate developer request. Triggers, rules and examples: [Diagrams](./diagrams).
+
 ## Bilingual documentation
 
 All documentation exists in two languages:

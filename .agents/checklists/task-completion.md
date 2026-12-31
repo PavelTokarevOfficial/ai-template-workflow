@@ -14,6 +14,7 @@ Run before reporting a task as done.
 - [ ] Product decisions are recorded in `docs/*/about.md` if applicable.
 - [ ] Deployment strategy changes are recorded in `docs/*/deploy/` if applicable.
 - [ ] Documentation was updated in both `docs/ru/` and `docs/en/` and follows `docs/en/foundation/documentation-standard.md` if docs changed.
+- [ ] Required Mermaid diagrams were added or updated in both languages when feature behavior, data schema, lifecycle states, architecture, integrations, deployment or module dependencies changed (`docs/en/foundation/diagrams.md`).
 - [ ] VitePress still builds if docs or config changed: `cd docs && npm run docs:build`.
 - [ ] No secrets, temporary files or generated artifacts are committed.
 - [ ] Report what changed, what was verified and any open questions.

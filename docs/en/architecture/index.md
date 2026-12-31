@@ -4,7 +4,7 @@
 
 ```text
 /
-├── docs/          # documentation (VitePress, ru/en)
+├── docs/          # documentation (VitePress + Mermaid, ru/en)
 ├── .agents/       # AI agent instructions, checklists, Skills and rules
 ├── project/       # future application code
 │   ├── frontend/

@@ -22,7 +22,7 @@ If automated tests are not set up in the project yet, the developer decides whet
 - There are no obvious security issues or leaked secrets.
 - The change does not break existing scenarios.
 - Tests or manual checks match the risk of the change.
-- Documentation is updated when behavior or architecture changed.
+- Documentation and its diagrams are updated when behavior, data, states or architecture changed.
 
 ## Review comment format
 
